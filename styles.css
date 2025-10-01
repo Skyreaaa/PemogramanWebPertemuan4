@@ -1,0 +1,41 @@
+body {
+    background-color: lightblue;
+}
+.ataskotak{
+    text-align: center;
+}
+.kotak1{
+    width: 1000px;
+    height: 400px;
+    border: 1px solid black;
+    margin: auto;
+}
+.kotak2{
+    width: 1000px; 
+    height: 1200px;
+    margin: 50px auto 0 auto;
+
+}
+.kiri2 {
+    float: left;
+    width: 330px;
+    height: 100%;
+    border: 1px solid black;
+    margin-right: 15px;
+}
+.kecil1{
+    
+}
+.kanan2 {
+    float: left;
+    width: 650px;
+    height: 100%;
+    border: 1px solid black;
+}
+.kotak3{
+    width: 1000px;
+    height: 600px;
+    border: 1px solid black;
+    margin: auto;
+    margin-top: 50px;
+}
